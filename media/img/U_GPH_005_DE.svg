@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="597.6pt" height="270pt" viewBox="0 0 597.6 270" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>Wenner-Anordnung</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Wenner-Anordnung</dc:title>
+    <dc:description>Vier Elektroden A, M, N, B entlang einer ebenen Oberfläche. Alle drei Abstände betragen 5 m. Strom an A und B, Spannung an M und N.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Learning Courses</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 270 
+L 597.6 270 
+L 597.6 0 
+L 0 0 
+z
+" style="fill: #fafafa"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 6.034084 234.252076 
+L 591.565916 234.252076 
+L 591.565916 143.089606 
+L 6.034084 143.089606 
+z
+" clip-path="url(#p5a75b0d694)" style="fill: #e4edf3; stroke: #e4edf3; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 6.034084 143.089606 
+L 591.565916 143.089606 
+" clip-path="url(#p5a75b0d694)" style="fill: none; stroke: #343e4e; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 71.261723 165.216419 
+L 71.261723 116.53743 
+" clip-path="url(#p5a75b0d694)" style="fill: none; stroke: #175c80; stroke-width: 4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 222.953908 165.216419 
+L 222.953908 116.53743 
+" clip-path="url(#p5a75b0d694)" style="fill: none; stroke: #b04922; stroke-width: 4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 374.646092 165.216419 
+L 374.646092 116.53743 
+" clip-path="url(#p5a75b0d694)" style="fill: none; stroke: #175c80; stroke-width: 4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 526.338277 165.216419 
+L 526.338277 116.53743 
+" clip-path="url(#p5a75b0d694)" style="fill: none; stroke: #b04922; stroke-width: 4; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="71.261723" y="108.571778" transform="rotate(-0 71.261723 108.571778)">A</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="222.953908" y="108.571778" transform="rotate(-0 222.953908 108.571778)">M</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="374.646092" y="108.571778" transform="rotate(-0 374.646092 108.571778)">N</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="526.338277" y="108.571778" transform="rotate(-0 526.338277 108.571778)">B</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="298.8" y="37.588961" transform="rotate(-0 298.8 37.588961)">Spannungsmessung ΔV</text>
+   </g>
+   <g id="patch_3">
+    <path d="M 77.417893 192.653668 
+Q 147.10846 192.653668 216.799026 192.653668 
+" style="fill: none; stroke: #343e4e; stroke-linecap: round"/>
+    <path d="M 81.817893 194.853668 
+L 77.417893 192.653668 
+L 81.817893 190.453668 
+" style="fill: none; stroke: #343e4e; stroke-linecap: round"/>
+    <path d="M 212.399026 190.453668 
+L 216.799026 192.653668 
+L 212.399026 194.853668 
+" style="fill: none; stroke: #343e4e; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="147.107815" y="210.355118" transform="rotate(-0 147.107815 210.355118)">a = 5 m</text>
+   </g>
+   <g id="patch_4">
+    <path d="M 229.110078 192.653668 
+Q 298.800644 192.653668 368.491211 192.653668 
+" style="fill: none; stroke: #343e4e; stroke-linecap: round"/>
+    <path d="M 233.510078 194.853668 
+L 229.110078 192.653668 
+L 233.510078 190.453668 
+" style="fill: none; stroke: #343e4e; stroke-linecap: round"/>
+    <path d="M 364.091211 190.453668 
+L 368.491211 192.653668 
+L 364.091211 194.853668 
+" style="fill: none; stroke: #343e4e; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="298.8" y="210.355118" transform="rotate(-0 298.8 210.355118)">a = 5 m</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 380.802262 192.653668 
+Q 450.492829 192.653668 520.183395 192.653668 
+" style="fill: none; stroke: #343e4e; stroke-linecap: round"/>
+    <path d="M 385.202262 194.853668 
+L 380.802262 192.653668 
+L 385.202262 190.453668 
+" style="fill: none; stroke: #343e4e; stroke-linecap: round"/>
+    <path d="M 515.783395 190.453668 
+L 520.183395 192.653668 
+L 515.783395 194.853668 
+" style="fill: none; stroke: #343e4e; stroke-linecap: round"/>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="450.492185" y="210.355118" transform="rotate(-0 450.492185 210.355118)">a = 5 m</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #175c80" x="71.261723" y="228.056569" transform="rotate(-0 71.261723 228.056569)">+I</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #175c80" x="526.338277" y="228.056569" transform="rotate(-0 526.338277 228.056569)">−I</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 13.2px; font-family: 'DejaVu Sans'; text-anchor: start" x="3.00024" y="13.030178" transform="rotate(-0 3.00024 13.030178)">Wenner-Anordnung</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p5a75b0d694">
+   <rect x="3.00024" y="28.030178" width="591.59952" height="238.969582"/>
+  </clipPath>
+ </defs>
+</svg>
